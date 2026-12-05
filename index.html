@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PHANTOM X | Digital Security</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="brand">
+      <span class="brand-icon">◈</span>
+      <div>
+        <h2>PHANTOM X</h2>
+        <small>DIGITAL SECURITY</small>
+      </div>
+    </div>
+
+    <p class="menu-label">MAIN MENU</p>
+
+    <nav>
+      <button class="nav-btn active" data-section="dashboard">
+        ◫ Dashboard
+      </button>
+
+      <button class="nav-btn" data-section="nexo">
+        ◈ NEXO Intelligence
+      </button>
+
+      <button class="nav-btn" data-section="core">
+        ⛨ PHANTOM CORE
+      </button>
+
+      <button class="nav-btn" data-section="translator">
+        ⇄ PX Translator 3.6
+      </button>
+
+      <button class="nav-btn" data-section="alerts">
+        ◉ Alert Center
+      </button>
+    </nav>
+
+    <div class="sidebar-footer">
+      <span class="status-dot"></span>
+      SYSTEM ONLINE
+      <small>PHANTOM X · 3.6</small>
+    </div>
+
+  </aside>
+
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">SECURITY ENVIRONMENT</p>
+        <h1 id="page-title">Control Center</h1>
+      </div>
+
+      <div class="system-status">
+        <span class="status-dot"></span>
+        ACTIVE
+      </div>
+    </header>
+
+
+    <!-- DASHBOARD -->
+    <section id="dashboard" class="content-section active">
+
+      <p class="eyebrow">OVERVIEW / 001</p>
+
+      <h2>Welcome to PHANTOM X</h2>
+
+      <p class="description">
+        Your digital environment. Intelligence,
+        encryption and security in one place.
+      </p>
+
+      <div class="stats-grid">
+
+        <article class="stat-card">
+          <span>01 / INTELLIGENCE</span>
+          <h3>NEXO</h3>
+          <p>Interactive intelligence module</p>
+        </article>
+
+        <article class="stat-card">
+          <span>02 / PROTECTION</span>
+          <h3>PHANTOM CORE</h3>
+          <p>Security monitoring environment</p>
+        </article>
+
+        <article class="stat-card">
+          <span>03 / ENCRYPTION</span>
+          <h3>PX 3.6</h3>
+          <p>Phantom X translation system</p>
+        </article>
+
+        <article class="stat-card">
+          <span>04 / NOTIFICATIONS</span>
+          <h3>ALERT CENTER</h3>
+          <p>System notifications</p>
+        </article>
+
+      </div>
+
+      <div class="welcome-panel">
+        <p class="eyebrow">SYSTEM MESSAGE</p>
+        <h2>One environment. Multiple systems.</h2>
+        <p>
+          PHANTOM X centralizes its intelligence,
+          encryption and protection modules.
+        </p>
+      </div>
+
+    </section>
+
+
+    <!-- NEXO -->
+    <section id="nexo" class="content-section">
+
+      <p class="eyebrow">MODULE / 001</p>
+
+      <h2>NEXO INTELLIGENCE</h2>
+
+      <p class="description">
+        Interactive assistant and intelligent interface.
+      </p>
+
+      <div class="module-panel">
+
+        <div class="module-heading">
+          <h3>◈ NEXO CORE</h3>
+          <span class="tag">INTERFACE READY</span>
+        </div>
+
+        <div id="nexo-messages" class="chat-messages">
+          <div class="bot-message">
+            NEXO: Hola. Soy el módulo de inteligencia
+            de PHANTOM X. ¿En qué puedo ayudarte?
+          </div>
+        </div>
+
+        <form id="nexo-form" class="chat-form">
+          <input
+            id="nexo-input"
+            type="text"
+            placeholder="Escribe un mensaje..."
+            autocomplete="off"
+          >
+          <button type="submit">ENVIAR</button>
+        </form>
+
+        <small class="notice">
+          NEXO utiliza respuestas locales de demostración.
+          La inteligencia externa requiere una conexión segura
+          a un servicio de IA.
+        </small>
+
+      </div>
+
+    </section>
+
+
+    <!-- PHANTOM CORE -->
+    <section id="core" class="content-section">
+
+      <p class="eyebrow">MODULE / 003</p>
+
+      <h2>PHANTOM CORE</h2>
+
+      <p class="description">
+        Digital protection and security monitoring.
+      </p>
+
+      <div class="module-panel">
+
+        <div class="module-heading">
+          <h3>SECURITY CENTER</h3>
+          <span class="tag">MONITORING</span>
+        </div>
+
+        <div class="security-status">
+          <span class="status-dot"></span>
+          LOCAL INTERFACE ACTIVE
+        </div>
+
+        <p>
+          El sistema puede analizar mensajes introducidos
+          para detectar posibles señales de riesgo.
+        </p>
+
+        <textarea
+          id="security-input"
+          placeholder="Introduce un mensaje para analizar..."
+        ></textarea>
+
+        <button id="analyze-btn" class="primary-btn">
+          ANALIZAR MENSAJE
+        </button>
+
+        <div id="security-result" class="result-box">
+          Esperando análisis...
+        </div>
+
+        <small class="notice">
+          Este análisis es una demostración local,
+          no un antivirus ni un sistema de detección
+          de amenazas en tiempo real.
+        </small>
+
+      </div>
+
+    </section>
+
+
+    <!-- TRANSLATOR -->
+    <section id="translator" class="content-section">
+
+      <p class="eyebrow">MODULE / 002</p>
+
+      <h2>PHANTOM X TRANSLATOR</h2>
+
+      <p class="description">
+        PX 3.6 · Encryption environment
+      </p>
+
+      <div class="translator-panel">
+
+        <div class="translator-header">
+          <h3>PX TRANSLATOR 3.6</h3>
+          <span class="tag">SYSTEM ACTIVE</span>
+        </div>
+
+        <label for="px-input">INPUT</label>
+
+        <textarea
+          id="px-input"
+          placeholder="Escribe un mensaje..."
+        ></textarea>
+
+        <div class="translator-actions">
+
+          <button id="encrypt-btn" class="primary-btn">
+            CIFRAR
+          </button>
+
+          <button id="decrypt-btn" class="secondary-btn">
+            DESCIFRAR
+          </button>
+
+        </div>
+
+        <label for="px-output">OUTPUT</label>
+
+        <textarea
+          id="px-output"
+          placeholder="Resultado automático..."
+          readonly
+        ></textarea>
+
+        <div class="translator-actions">
+          <button id="copy-btn" class="secondary-btn">
+            COPIAR
+          </button>
+
+          <button id="clear-btn" class="secondary-btn">
+            LIMPIAR
+          </button>
+        </div>
+
+        <small class="notice">
+          Los códigos deben corresponder a la tabla
+          oficial de PHANTOM X 3.6.
+        </small>
+
+      </div>
+
+    </section>
+
+
+    <!-- ALERT CENTER -->
+    <section id="alerts" class="content-section">
+
+      <p class="eyebrow">MODULE / 004</p>
+
+      <h2>ALERT CENTER</h2>
+
+      <p class="description">
+        Notification and warning management.
+      </p>
+
+      <div class="module-panel">
+
+        <div class="module-heading">
+          <h3>NOTIFICATIONS</h3>
+          <span id="alert-count" class="tag">0 ALERTS</span>
+        </div>
+
+        <div id="alert-list" class="alert-list">
+          <p class="empty-message">
+            No hay alertas registradas.
+          </p>
+        </div>
+
+        <button id="clear-alerts" class="secondary-btn">
+          LIMPIAR ALERTAS
+        </button>
+
+      </div>
+
+    </section>
+
+    <footer class="footer">
+      PHANTOM X DIGITAL SECURITY · PX 3.6
+    </footer>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
